@@ -1,0 +1,7 @@
+keymap:
+  - name: Asus WMI Aura
+    remap:
+      KEY_UNKNOWN:
+        launch: ["asusctl", "aura", "effect", "--prev-mode"]
+      KEY_PROG4:
+        launch: ["asusctl", "aura", "effect", "--next-mode"]

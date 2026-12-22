@@ -1,0 +1,10 @@
+[Unit]
+Description=xremap for Asus WMI hotkeys
+After=multi-user.target
+
+[Service]
+ExecStart=/usr/bin/xremap --device "Asus WMI hotkeys" /home/ariev/.config/xremap/config.yml
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
